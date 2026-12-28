@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Harsh - Smart To Do</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="top-header">
+
+            <!-- DIGITAL CLOCK + DAY + DATE -->
+            <div class="date-time">
+                <div id="digitalTime">00:00:00 AM</div>
+                <div id="dayDate">Loading...</div>
+            </div>
+
+            <!-- ANALOG CLOCK -->
+            <div class="clock-area">
+                <div class="clock">
+
+                    <span class="number n12">12</span>
+                    <span class="number n3">3</span>
+                    <span class="number n6">6</span>
+                    <span class="number n9">9</span>
+
+                    <div class="hand hour" id="hourHand"></div>
+                    <div class="hand minute" id="minuteHand"></div>
+                    <div class="hand second" id="secondHand"></div>
+
+                    <div class="center-dot"></div>
+
+                </div>
+            </div>
+
+            <!-- TITLE -->
+            <div class="brand">
+                <h1>My Daily Tasks 📝</h1>
+                <p>Created by HARSH</p>
+            </div>
+
+        </div>
+
+        <!-- TASK INPUT -->
+        <div class="input-box">
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter your task">
+
+            <button onclick="addTask()">Add +</button>
+        </div>
+
+        <!-- TASK COUNT -->
+        <h3 id="count">Tasks: 0</h3>
+
+        <!-- TASK LIST -->
+        <ul id="taskList"></ul>
+
+        <p class="footer">
+            Made by Harsh | Keep Growing 🚀
+        </p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

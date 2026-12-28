@@ -1,0 +1,258 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #100d25, #29204a);
+    color: white;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 22px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.12);
+    box-shadow: 0 10px 35px rgba(0,0,0,0.3);
+}
+
+/* HEADER */
+
+.top-header {
+    text-align: center;
+}
+
+/* DIGITAL CLOCK + DATE */
+
+.date-time {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+#digitalTime {
+    font-size: 25px;
+    font-weight: bold;
+    color: #c4b5fd;
+    white-space: nowrap;
+}
+
+#dayDate {
+    font-size: 13px;
+    color: #ffffff;
+    line-height: 1.5;
+    text-align: left;
+}
+
+/* ANALOG CLOCK */
+
+.clock-area {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 22px;
+}
+
+.clock {
+    height: 145px;
+    width: 145px;
+    border: 3px solid #a78bfa;
+    border-radius: 50%;
+    position: relative;
+    background: rgba(255,255,255,0.04);
+    box-shadow: 0 0 20px rgba(167,139,250,0.35);
+}
+
+.number {
+    position: absolute;
+    font-size: 13px;
+    font-weight: bold;
+    color: white;
+}
+
+.n12 {
+    top: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.n3 {
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.n6 {
+    bottom: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.n9 {
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.hand {
+    position: absolute;
+    bottom: 50%;
+    left: 50%;
+    transform-origin: bottom center;
+    border-radius: 10px;
+    z-index: 2;
+}
+
+.hour {
+    height: 37px;
+    width: 5px;
+    background: white;
+}
+
+.minute {
+    height: 50px;
+    width: 3px;
+    background: #c4b5fd;
+}
+
+.second {
+    height: 55px;
+    width: 2px;
+    background: #fb7185;
+}
+
+.center-dot {
+    position: absolute;
+    height: 9px;
+    width: 9px;
+    background: #fb7185;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 3;
+}
+
+/* TITLE */
+
+.brand h1 {
+    font-size: 25px;
+    margin-bottom: 7px;
+}
+
+.brand p {
+    color: #c4b5fd;
+    font-size: 13px;
+}
+
+/* INPUT */
+
+.input-box {
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.input-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    background: #ffffff;
+    color: #222;
+    font-size: 14px;
+}
+
+.input-box button {
+    border: none;
+    padding: 12px 17px;
+    border-radius: 10px;
+    background: #8b5cf6;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* TASK COUNT */
+
+#count {
+    margin: 22px 0 12px;
+    color: #c4b5fd;
+}
+
+/* TASK LIST */
+
+#taskList {
+    list-style: none;
+}
+
+#taskList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    background: rgba(255,255,255,0.09);
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    overflow-wrap: anywhere;
+}
+
+#taskList li span {
+    flex: 1;
+    cursor: pointer;
+}
+
+#taskList li span.done {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+
+#taskList li button {
+    border: none;
+    background: #ef4444;
+    color: white;
+    padding: 7px 10px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+/* FOOTER */
+
+.footer {
+    text-align: center;
+    color: #a9a1c5;
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+/* MOBILE */
+
+@media (max-width: 400px) {
+    .container {
+        padding: 18px;
+    }
+
+    #digitalTime {
+        font-size: 21px;
+    }
+
+    #dayDate {
+        font-size: 12px;
+    }
+
+    .brand h1 {
+        font-size: 22px;
+    }
+}
